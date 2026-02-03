@@ -34,6 +34,7 @@ window-height = 30
 background-opacity = 0.8
 background-blur = true
 
+theme = TokyoNight
 
 # window-padding-x = 2
 #
